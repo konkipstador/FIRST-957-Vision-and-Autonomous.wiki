@@ -8,5 +8,6 @@ If your team chooses to use an external processor, this means that your robot sy
 
 The Pi will have to create a camera server that the Driver Station will connect to and stream live video from the robot. The Pi will also have to send information to the RoboRio for it to calculate movements during autonomous. If you have multiple cameras, you will have to stream multiple streams to the Driver Station or condense them into one stream that activates the desired camera when asked to. The latter is recommended due to bandwidth issues. One autonomous camera equipped with a LED light ring is sufficient.
 
-## GRIP (Download Link https://github.com/WPIRoboticsProjects/GRIP/releases)
+## GRIP
 The Graphically Represented Image Processing engine (GRIP) is your friend. The basic premise of GRIP is that it generates code based on camera inputs, and gives you a lot of options for filtering out noise in a camera stream. GRIP generated code then can be ran in a separate class and called whenever you want to process an image.
+(Download Link https://github.com/WPIRoboticsProjects/GRIP/releases)
