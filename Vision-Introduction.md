@@ -10,4 +10,5 @@ The Pi will have to create a camera server that the Driver Station will connect 
 
 ## GRIP
 The Graphically Represented Image Processing engine (GRIP) is your friend. The basic premise of GRIP is that it generates code based on camera inputs, and gives you a lot of options for filtering out noise in a camera stream. GRIP generated code then can be ran in a separate class and called whenever you want to process an image.
+
 (Download Link https://github.com/WPIRoboticsProjects/GRIP/releases)
